@@ -524,7 +524,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "../pcb/gerbers/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
