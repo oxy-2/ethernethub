@@ -1,23 +1,26 @@
-Name:,Price:,Link:
-,,
-,,
-01005 smd resistors: (5.1k is 0201),,
-4.7k,5.66 eur,https://pt.aliexpress.com/item/1005003769146065.html?spm=a2g0o.productlist.main.5.1bd51b4dLuyaNB&algo_pvid=d81e6cc8-4bb1-4f6e-80aa-3b12ab5296dd&pdp_ext_f=%7B%22order%22%3A%22161%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005003769146065%7C_p_origin_prod%3A
-5.1k,0.54 eur,https://pt.aliexpress.com/item/1005002069037554.html?spm=a2g0o.productlist.main.8.2c8b6308yLjodp&aem_p4p_detail=2026121422311113842980773407500003074708&algo_pvid=3f9daad9-9241-4d11-bc4a-593aaed07223&pdp_ext_f=%7B%22order%22%3A%22308%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005002069037554%7C_p_origin_prod%3A&search_p4p_id=2026121422311113842980773407500003074708_3
-10k,3.60 eur,https://pt.aliexpress.com/item/1005003769146065.html?spm=a2g0o.productlist.main.5.1bd51b4dLuyaNB&algo_pvid=d81e6cc8-4bb1-4f6e-80aa-3b12ab5296dd&pdp_ext_f=%7B%22order%22%3A%22161%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005003769146065%7C_p_origin_prod%3A
-,,
-01005 smd capacitors:,,
-10uF,,
-22pF,,
-0.1uF,,
-,,
-Power: (both are SOT223-3_tabpin2),,
-LD1117S12TR,,
-AMS1117-3.3,,
-,,
-IC: (its QFN64),,
-KSZ9563RNX,,
-,,
-Ports:,,
-type c 6pin power only,,
-RJ45 Amphenol RJM61BD3B8K1ANR,,
+Name:,Quantity:,Price: (euros),Link: (mouser)
+,,,
+,,,
+01005 smd resistors:,,,
+4.7k,3,0.12,https://eu.mouser.com/en/ProductDetail/YAGEO/RC0100FR-074K7L?qs=Ghq3E7L6HNdYKVnLu31f4A%3D%3D
+5.1k,2,0.14,https://eu.mouser.com/en/ProductDetail/YAGEO/RC0100FR-075K1L?qs=NgbZBzc1CyEJlTbYeQ0Drg%3D%3D
+10k,1,0.9,https://eu.mouser.com/en/ProductDetail/YAGEO/RC0100JR-0710KL?qs=Ghq3E7L6HNdZTJXEKfBDDQ%3D%3D
+,,,
+01005 smd capacitors:,,,
+10uF (0201),4,0.87,https://eu.mouser.com/en/ProductDetail/KYOCERA-AVX/KGM03DR50G106MH?qs=iLKYxzqNS76PsWzG2ClQ2g%3D%3D
+22pF,2,0.12,https://eu.mouser.com/en/ProductDetail/YAGEO/CC0100JRNPO7BN220?qs=tS%2FAHvPQ%2F57J7MKE4RHDjA%3D%3D
+0.1uF,17,0.13,https://eu.mouser.com/en/ProductDetail/YAGEO/CC0100MRX5R5BB104?qs=vJF2aRtctcA5wvVJ0Hu0AA%3D%3D
+,,,
+Power: (both are SOT223-3_tabpin2),,,
+LD1117S12TR,1,0.47,https://eu.mouser.com/en/ProductDetail/STMicroelectronics/LD1117S12TR?qs=61zNq1xPlVSs7%252BqGq4VslA%3D%3D
+AMS1117-3.3,1,1.36,https://eu.mouser.com/en/ProductDetail/Texas-Instruments/LM1117MPX-3.3-NOPB?qs=X1J7HmVL2ZHRbBIxXi4utg%3D%3D
+,,,
+IC: (its QFN64),,,
+KSZ9563RNXC,1,,https://eu.mouser.com/en/ProductDetail/Microchip-Technology/KSZ9563RNXC?qs=qpJ%252B%252B%252Bdg6p27gDsrNtJrEg%3D%3D
+,,,
+Ports:,,,
+type c 6pin power only,1,0.48,https://eu.mouser.com/en/ProductDetail/Same-Sky/UJC-HP2-3-SMT-TR?qs=HoCaDK9Nz5cglCCyoWNzZg%3D%3D
+RJ45 Amphenol RJM61BD3B8K1ANR,2,4.16,https://eu.mouser.com/en/ProductDetail/Amphenol-Commercial-Products/RJMG1BD3B8K1ANR?qs=8nwx9VzGl4z0N6DynlxHHg%3D%3D
+,,,
+Crystal:,,,
+25Mhz 3225 4p,1,0.48,https://eu.mouser.com/en/ProductDetail/ABRACON/ABM8-25.000MHZ-B4Y-T?qs=9vOqFld9vZX5pHv0BLr5vg%3D%3D
